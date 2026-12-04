@@ -1,4 +1,10 @@
 {
+  "magnetic-prism": {
+    "src": "assets/teasers/magnetic-prism.png",
+    "alt": "Front view of eyeglasses fitted with the magnetic multiplexing prism clip-on.",
+    "width": 280,
+    "height": 102
+  },
   "spatial-iq": {
     "src": "assets/teasers/spatial-iq.png",
     "alt": "Spatial-IQ: human hierarchical counting compared with multimodal model reasoning.",

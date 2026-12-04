@@ -47,6 +47,23 @@
   },
   {
     "year": "2026",
+    "date": "2026-12-01",
+    "title": "Technical Report: Magnetic Multiplexing Prism Clip-on for Patients with Monocular Vision",
+    "authors": "Wei Hau Lew, Jae-Hyun Jung, Eli Peli",
+    "venue": "Ophthalmic and Physiological Optics",
+    "type": "Publication",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1007/s44402-026-00241-x"
+      }
+    ],
+    "id": "publication-202612",
+    "teaser_id": "magnetic-prism",
+    "metadata_source": "https://api.crossref.org/works/10.1007/s44402-026-00241-x"
+  },
+  {
+    "year": "2026",
     "date": "2026-07-23",
     "title": "Fast light field rendering from three-dimensional (3d) representations",
     "authors": "Jonghyun Kim, Cheng Sun, Michael Stengel, Andrew Russell, Jae-Hyun Jung, Shalini De Mello, David Patrick Luebke",
