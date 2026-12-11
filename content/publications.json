@@ -105,21 +105,22 @@
   },
   {
     "year": "2026",
-    "date": "2026-06-22",
-    "title": "Pedestrian Collision Detection and Avoidance in Cerebral Visual Impairment During Unrestricted Walking in an Immersive Virtual Reality Environment",
+    "date": "2026-12-11",
+    "title": "Pedestrian collision detection and avoidance in cerebral visual impairment during unrestricted walking in an immersive virtual reality environment",
     "authors": "Jonathan K. Doyon, Madeleine Heynen, Wei Hau Lew, Alex Daejoon Hwang, Jae-Hyun Jung, Lotfi B. Merabet",
-    "venue": "Research Square preprint · PubMed Central",
-    "type": "Preprint",
+    "venue": "Scientific Reports",
+    "type": "Publication",
     "links": [
       {
         "label": "Paper",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321285/"
+        "url": "https://doi.org/10.1038/s41598-026-83417-2"
       }
     ],
-    "source": "https://research.nvidia.com/publication/2026-06_pedestrian-collision-detection-and-avoidance-cerebral-visual-impairment-during",
+    "source": "https://www.nature.com/articles/s41598-026-83417-2",
     "id": "publication-3",
     "teaser_id": "cvi-walking",
-    "authors_original": "Jonathan K. Doyon, Madeleine Heynen, Wei Hau Lew, Alex D. Hwang, Jae-Hyun Jung, Lotfi B. Merabet"
+    "authors_original": "Jonathan K. Doyon, Madeleine Heynen, Wei Hau Lew, Alex D. Hwang, Jae-Hyun Jung, Lotfi B. Merabet",
+    "metadata_source": "https://api.crossref.org/works/10.1038/s41598-026-83417-2"
   },
   {
     "year": "2025",
